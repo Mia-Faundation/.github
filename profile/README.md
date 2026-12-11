@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Mia-Faundation/.github/main/profile/mia-banner.svg" width="100%" alt="MIA Foundation — Independent research. Independent creation.">
+
 # MIA FOUNDATION
 
 **Independent research. Independent creation.**
@@ -32,6 +34,10 @@ Other development work is managed internally. Private repositories are not liste
 - **Transparent engineering:** distinguish implemented features from proposals.
 - **Creative freedom:** treat software and language as instruments of expression.
 - **Responsible stewardship:** respect project licenses, contributors and repository access controls.
+
+## Visual identity
+
+[Foundation brand assets and usage](https://github.com/Mia-Faundation/.github/blob/main/profile/BRAND.md)
 
 ## Governance
 
