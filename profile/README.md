@@ -1,46 +1,57 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mia-Faundation/.github/main/profile/mia-banner.svg" width="100%" alt="MIA Foundation — Independent research. Independent creation.">
+<img src="./mia-banner.svg" width="100%" alt="MIA Foundation — Independent research. Independent creation.">
 
-# MIA FOUNDATION
-
-**Independent research. Independent creation.**
+[**WEBSITE**](https://cron613.github.io/agor/foundation/)　·　[**PROJECTS**](https://github.com/orgs/Mia-Faundation/projects)　·　[**FOUNDER**](https://github.com/cron613)
 
 *We build systems to explore what systems cannot explain.*
-
-[Foundation website](https://cron613.github.io/agor/foundation/) · [Projects](https://github.com/orgs/Mia-Faundation/projects) · [Founder](https://github.com/cron613)
 
 </div>
 
 ---
 
-## About
+## 01 / About the foundation
 
 MIA Foundation is an independent project group founded and maintained by [cron613](https://github.com/cron613). Our work brings programming languages, software engineering and narrative experimentation together.
 
-## Public projects
+## 02 / Selected public work
 
-| Project | Focus | Resources |
-| :--- | :--- | :--- |
-| **Agor** | Programming language, compiler and virtual machine | [Website](https://cron613.github.io/agor/) · [Source](https://github.com/cron613/agor) |
-| **MIA — 嘉夢** | Sound- and dialogue-driven narrative game | [Repository](https://github.com/cron613/-) |
-| **Alloy Language** | Language development and experimentation | [Repository](https://github.com/cron613/alloy_language) |
+<a href="https://github.com/cron613/agor"><img src="./project-agor.svg" width="100%" alt="Agor"></a>
+
+An independent programming language with its own compiler, bytecode and virtual machine. [Official website](https://cron613.github.io/agor/). [Repository](https://github.com/cron613/agor)
+
+<a href="https://github.com/cron613/-"><img src="./project-mia.svg" width="100%" alt="MIA — 嘉夢"></a>
+
+A sound- and dialogue-driven narrative game. See its repository for credits and licensing. [Repository](https://github.com/cron613/-)
+
+<a href="https://github.com/cron613/alloy_language"><img src="./project-alloy.svg" width="100%" alt="Alloy Language"></a>
+
+A language development project with examples, benchmarks and tools. [Repository](https://github.com/cron613/alloy_language)
 
 Other development work is managed internally. Private repositories are not listed here.
 
-## Principles
+---
 
-- **Independent inquiry:** explore ideas beyond immediate popularity.
-- **Transparent engineering:** distinguish implemented features from proposals.
-- **Creative freedom:** treat software and language as instruments of expression.
-- **Responsible stewardship:** respect project licenses, contributors and repository access controls.
+## 03 / Research principles
 
-## Visual identity
+| **01 · Independent inquiry** | **02 · Transparent engineering** |
+| :--- | :--- |
+| Explore ideas beyond immediate popularity. | Distinguish implemented features from proposals. |
+| **03 · Creative freedom** | **04 · Responsible stewardship** |
+| Software and language as instruments of expression. | Respect licenses, contributors and access controls. |
 
-[Foundation brand assets and usage](https://github.com/Mia-Faundation/.github/blob/main/profile/BRAND.md)
-
-## Governance
+## 04 / Governance and resources
 
 MIA Foundation is an informal, individually maintained project group, not a registered foundation, charity or separate legal entity. Project listings do not transfer ownership or imply external financial sponsorship. Each repository retains its existing license and contributor rights.
 
 [Organization projects](https://github.com/orgs/Mia-Faundation/projects) · [Foundation charter](https://github.com/cron613/agor/blob/master/docs/foundation/README.md)
+
+[Visual identity and brand assets](./BRAND.md)
+
+<div align="center">
+
+<img src="./mia-mark.svg" width="56" alt="MIA monogram">
+
+**MIA FOUNDATION** · Language / Computation / Creation
+
+</div>
