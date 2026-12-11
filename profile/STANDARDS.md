@@ -1,6 +1,6 @@
 # MIA Foundation | Engineering standards
 
-**Edition:** 0.1 · **Date:** 2026-12-12 · **Status:** proposed internal baseline, pending maintainer adoption
+**Edition:** 0.2 · **Date:** 2026-12-12 · **Status:** proposed internal baseline, pending maintainer adoption
 
 These are house standards for new and substantially changed work. They are not international certifications, legal obligations, or claims of existing compliance. Existing project conventions remain valid until a migration is agreed. MUST indicates a requirement for work claiming conformance; SHOULD indicates the default with documented exceptions; MAY indicates an option.
 
@@ -91,6 +91,85 @@ Every external dependency review MUST cover: source and publisher, version, lice
 
 Standards IDs remain stable; edits increment document revision and record change history. A maintainer reviews proposed, adopted, superseded and withdrawn status. Changes do not automatically rewrite repositories. A project may record a scoped exception with rationale, affected rule, owner, review date and compensating controls. Conformance is a documented review result, not a badge granted by this file.
 
+## MIA-STD-0008 — Performance budgets and evidence grades
+
+Every performance claim MUST identify the target environment, workload, baseline, resource budget and measured outcome. Set project-specific budgets for latency, throughput, memory, disk and startup time rather than declaring one universal speed threshold.
+
+| Grade | Evidence |
+| --- | --- |
+| E0 | Unmeasured or estimated |
+| E1 | Local measurement with documented conditions |
+| E2 | Repeatable scripted benchmark with retained raw results |
+| E3 | Independently reproduced measurement or verified equivalent environment |
+
+Record median, variability and sample count; compare only comparable workloads. Do not confuse an evidence grade with a speed grade.
+
+## MIA-STD-0009 — Error taxonomy and diagnostic records
+
+Use stable codes of the form MIA-SUBSYSTEM-NNNN, such as MIA-DB-0001 or MIA-VM-0001. Allocate numbers in each subsystem's registry; never reuse a published code for a different meaning.
+
+| Level | Meaning |
+| --- | --- |
+| DEBUG | Development diagnostics |
+| INFO | Normal lifecycle event |
+| WARN | Degradation or recoverable anomaly |
+| ERROR | A requested operation failed |
+| CRITICAL | Core functionality or critical data integrity is at risk |
+
+A diagnostic record SHOULD include UTC time, component, version, error code, correlation ID and sanitized context. Public responses MUST omit secrets, private paths and unnecessary internal details. Distinguish transient from permanent errors; retries MUST be bounded, and writes retried only with appropriate idempotency safeguards.
+
+## MIA-STD-0010 — Repository structure and file stewardship
+
+Suggested directories for new projects: src/ or ecosystem-native source directories; tests/ for verification; docs/ for design and usage; tools/ for development tooling; examples/ for examples; assets/ for licensed resources. Generated output belongs in a separate ignored directory unless intentionally distributed.
+
+Each repository SHOULD have README, license information, dependency manifest, appropriate ignore rules, a build/test guide and documented entry points. Keep local credentials, personal data and temporary machine-specific paths out of Git. Document deviations where an engine or language requires its own layout.
+
+## MIA-STD-0011 — Document and research identifiers
+
+| Prefix | Record |
+| --- | --- |
+| MIA-STD | Internal standard |
+| MIA-RFC | Proposed technical change |
+| MIA-ADR | Architecture decision |
+| MIA-EXP | Experiment |
+| MIA-REP | Research or test report |
+| MIA-INC | Incident record |
+| MIA-REL | Release record |
+
+Use PREFIX-NNNN with a number allocated in a registry; IDs are immutable, revisions are separate. A record SHOULD include title, author or responsible role, creation date, status, revision and related IDs. Do not publish confidential records solely to satisfy numbering rules.
+
+## MIA-STD-0012 — Compatibility and support
+
+Declare tested OS, architecture, runtime, dependency versions, supported data/protocol versions and minimum requirements. Classify each target as verified, experimental, untested or unsupported. Untested does not mean incompatible. Document backward compatibility, migration instructions, deprecation and rollback behavior. Never infer compatibility only from compilation.
+
+## MIA-STD-0013 — Reliability and recovery
+
+Define acceptable data loss (RPO), recovery time (RTO), and service availability targets per system where relevant; goals are not measured outcomes. Classify impact as R1 (disposable experiment), R2 (recoverable project data), or R3 (critical release or irreplaceable authorized records). R3 work MUST have a documented backup and verified restoration plan before claiming conformance. Use transactional writes or atomic replacement where practical, and test interruption and corruption in isolation. Preserve retention requirements and legitimate deletion rights.
+
+## MIA-STD-0014 — Research and model evaluation
+
+Each experiment SHOULD record hypothesis, method, versions, input provenance, configuration, seed when applicable, environment, raw results and limitations. ML projects MUST distinguish training, validation and test sets when reporting generalization; check data leakage and licensing, report dataset size and task-appropriate metrics. Training loss alone is not a quality guarantee. Record failed and inconclusive experiments as well as successes.
+
+## MIA-STD-0015 — Accessibility and interface design
+
+Do not communicate important status using color alone; use text, symbols or patterns. Provide keyboard access, legible contrast, adjustable or scalable text where practical, and alternatives to essential sound cues and motion where relevant. Document tested accessibility behavior and known limitations. User-facing errors SHOULD explain what happened and safe recovery steps. Do not claim compliance with external accessibility standards without evaluation.
+
+## MIA-STD-0016 — Project maturity and lifecycle
+
+| Grade | Meaning |
+| --- | --- |
+| M0 | Concept or design |
+| M1 | Experimental prototype |
+| M2 | Working implementation with basic verification |
+| M3 | Release candidate meeting documented acceptance criteria |
+| M4 | Maintained release with documented support and verification |
+
+Grades describe evidence, not prestige; a project can regress. Apply grades to a defined version or component, never infer the whole project's maturity from one successful demonstration. Archived and discontinued are separate lifecycle statuses. Maintain a dated assessment and explicitly record unknowns.
+
+## MIA-STD-0017 — Distribution and artifact classification
+
+Classify artifacts as source, debug, test, release or archival. Record platform, version, size in bytes, digest algorithm and digest, build reference, license and signature status where appropriate. A verified signature establishes integrity and signer attribution under the relevant trust assumptions, not absence of defects. Test installation and removal, keep user data separate from replaceable program files, and document offline behavior and any network dependencies.
+
 ### Project conformance record template
 
 | Field | Value |
@@ -109,5 +188,6 @@ Standards IDs remain stable; edits increment document revision and record change
 | Revision | Date | Change |
 | --- | --- | --- |
 | 0.1 | 2026-12-12 | Initial proposed engineering baseline |
+| 0.2 | 2026-12-12 | Add performance, diagnostics, structure, records, compatibility, reliability, research, accessibility, maturity and distribution standards |
 
 [Back to the foundation profile](README.md)
