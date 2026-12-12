@@ -89,7 +89,7 @@ MIA Foundation is an informal, individually maintained project group, not a regi
 
 [Organization projects](https://github.com/orgs/Mia-Faundation/projects) · [Foundation charter](https://github.com/cron613/agor/blob/master/docs/foundation/README.md)
 
-[Visual identity and brand assets](./BRAND.md) · [Engineering standards · MIA-STD](./STANDARDS.md) · [Internal governance · MIA-GOV](./GOVERNANCE.md) · [Operating rules · MIA-RUL](./RULES.md)
+[Visual identity and brand assets](./BRAND.md) · [Engineering standards · MIA-STD](./STANDARDS.md) · [Internal governance · MIA-GOV](./GOVERNANCE.md) · [Operating rules · MIA-RUL](./RULES.md) · [Legal research · MIA-LEGAL](./LEGAL.md)
 
 <div align="center">
 
